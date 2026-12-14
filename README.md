@@ -1,5 +1,7 @@
 # CISSP Study Resources
 
+> **Attribution:** This repository is a fork of [Jeffery W. Moore's CISSP Study Resources](https://github.com/jefferywmoore/CISSP-Study-Resources), retained as a study reference by Towfeeque Aalam. The original author's first-person statements, exam result, recommendations, LinkedIn profile and affiliate links below belong to Jeffery W. Moore, not to the maintainer of this fork. This fork is not a claim of CISSP certification or original authorship.
+
 Material and Resources pursing CISSP Certification!
 
 **CISSP Study Resources** is a collection of study and reference materials and my notes gathered as I worked towards certification. I passed the exam at 100 questions in April 2025, but I want to continue to improve and add value to this resource to make your certification process easier.
